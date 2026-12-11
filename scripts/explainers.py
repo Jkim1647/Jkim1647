@@ -122,7 +122,7 @@ def hds_flow(c, mode) -> str:
     css.append(_show("concl", 10.2, 11.3, C))
     out.append(f'<g class="a" style="animation-name:concl">'
                + t(820, ty + 5, "→ 하드웨어 · 소프트웨어 원인 분리", 14, c["ink"], 340, 600) + "</g>")
-    return _close(out, css, "2021.02–2024.01 · 수도권 사업장 담당 · 운영 · 유지보수 · 장애 대응 중심. 시스템 구조는 portfolio 문서 기준.", c, H)
+    return _close(out, css, "2022–2024.01 운영 · 수도권 사업장 담당 · 유지보수 · 장애 대응 중심. 시스템 구조는 portfolio 문서 기준.", c, H)
 
 
 # ── 2. 리팩토링: 고정 → 측정 → 개선 → 실제 DB 검증, 그리고 측정값 ──────────────────────────────
