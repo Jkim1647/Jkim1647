@@ -1,5 +1,5 @@
 {
- "total": 819,
+ "total": 861,
  "days": [
   {
    "date": "2025-12-21",
@@ -1633,7 +1633,7 @@
   },
   {
    "date": "2026-11-12",
-   "level": 2,
+   "level": 1,
    "count": 15
   },
   {
@@ -1748,12 +1748,12 @@
   },
   {
    "date": "2026-12-05",
-   "level": 2,
+   "level": 1,
    "count": 15
   },
   {
    "date": "2026-12-06",
-   "level": 3,
+   "level": 2,
    "count": 30
   },
   {
@@ -1834,9 +1834,14 @@
   {
    "date": "2026-12-22",
    "level": 4,
-   "count": 57
+   "count": 61
+  },
+  {
+   "date": "2026-12-23",
+   "level": 3,
+   "count": 38
   }
  ],
- "active_days": 62,
+ "active_days": 63,
  "longest_streak": 8
 }
