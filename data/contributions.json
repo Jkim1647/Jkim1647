@@ -1,5 +1,5 @@
 {
- "total": 875,
+ "total": 891,
  "days": [
   {
    "date": "2025-12-28",
@@ -1845,8 +1845,13 @@
    "date": "2026-12-31",
    "level": 1,
    "count": 5
+  },
+  {
+   "date": "2027-01-01",
+   "level": 2,
+   "count": 16
   }
  ],
- "active_days": 66,
+ "active_days": 67,
  "longest_streak": 8
 }
